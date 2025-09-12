@@ -1,0 +1,1 @@
+export const POSITIONS = ["G","D","L","R","M","F","S"];
